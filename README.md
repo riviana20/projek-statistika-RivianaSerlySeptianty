@@ -95,9 +95,7 @@ jupyter notebook Modul_9_Praktikum_EDA_Mall_Customers.ipynb
 
 ## 🖼️ Screenshot Dashboard
 
-> Tambahkan screenshot dashboard Plotly di folder `screenshots/` lalu tampilkan di sini:
->
-> `![Dashboard](screenshots/dashboard.png)`
+> <img width="1920" height="1080" alt="dashboard" src="https://github.com/user-attachments/assets/d8e362f4-c3ff-4998-93b5-9b9d77b2d0af" />
 
 ---
 
